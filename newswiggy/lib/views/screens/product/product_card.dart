@@ -1,0 +1,1 @@
+// Please delete this file. Use lib/views/widgets/product_card.dart instead.
